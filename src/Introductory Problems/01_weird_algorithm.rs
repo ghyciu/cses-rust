@@ -1,7 +1,7 @@
 use std::io;
 fn main() {
   let mut input_string: String = String::new();
-  io::stdin().read_line(&mut input_string).expect("Failed to read from stdin");
+  io::stdin().read_line(&mut input_string).expect("");
   let mut input: i64 = input_string.trim().parse().unwrap();
   print!("{} ", input);
   while input != 1 {
